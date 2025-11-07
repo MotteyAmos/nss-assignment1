@@ -15,7 +15,7 @@ import SpiralSpinner from "./Spinner3D";
 export default function () {
   return (
     <Card className="h-full bg-[#aef31f] w-full p-0 pb-1 border-none">
-      <CardContent>
+      <CardContent className="flex flex-col justify-between">
         <div>
           <SpiralSpinner />
         </div>
